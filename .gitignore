@@ -1,0 +1,10 @@
+.vscode
+.VSCodeCounter
+
+build
+**/build/
+
+**/*.exe
+**/*.out
+**/*.app
+**/main
